@@ -1,6 +1,10 @@
-This is the web page of matlab2tikz, a MATLAB script to convert MATLAB into TikZ figures for easy and consistent inclusion into LaTeX.
+This is the wiki page of matlab2tikz, a MATLAB (r) script to convert MATLAB (r) into TikZ figures for easy and consistent inclusion into LaTeX.
+
+h3. Go get it!
 
 You find the download section on "MATLAB (r) Central":http://www.mathworks.com/matlabcentral/fileexchange/22022-matlab2tikz; if you like the script, you can rate it on this page to make it stick out more to other users.
+
+h3. Core functionality
 
 As of now, matlab2tikz does not implement the conversion of all possible MATLAB (r) figures. In particular, 3D plots are not yet supported; however, with the advent of Pgfplot 1.3, this goal came into reach. If you have a nice 2D plot, matlab2tikz might just do what you want it to. Among the supported features right now are:
 
@@ -56,4 +60,4 @@ bc. \documentclass{...}
 
 h2. Feedback
 
-If you experience bugs or have feature requests, please do not hesitate to file an issue right here on github, or to contact the maintainer directly.
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on github or visit the "matlab2tikz forum":http://win.ua.ac.be/~nschloe/forum/12.
