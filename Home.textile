@@ -54,4 +54,6 @@ bc. \documentclass{...}
 [...]
 \begin{document} [...] 
 
-If you experience bugs or have feature requests, please do not hesitate to contact the maintainer, or visit the matlab2tikz forum. You can follow the development at the WebSVN interface or check out the latest and greatest yourself via $ svn co svn://macos.cmi.ua.ac.be:/home/wins/toegw/nschloe/svnrepos/matlab2tikz 
+h2. Feedback
+
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on gibhub, or to contact the maintainer directly.
