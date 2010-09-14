@@ -56,4 +56,4 @@ bc. \documentclass{...}
 
 h2. Feedback
 
-If you experience bugs or have feature requests, please do not hesitate to file an issue right here on gibhub, or to contact the maintainer directly.
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on github, or to contact the maintainer directly.
