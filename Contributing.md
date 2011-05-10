@@ -3,7 +3,7 @@
 If you have discovered and fixed a bug in matlab2tikz, and you'd like to be sure that other contributers will not destroy the functionality that you added, then you may want to think about adding a test function for your case.
 
 To this end, edit the file src/testfunctions.m and add a routine that produces a MATLAB(R) plot at the end of the file, e.g.,
-
+```matlab
 % =========================================================================
 % *** FUNCTION ylabels
 % =========================================================================
@@ -22,6 +22,7 @@ end
 % =========================================================================
 % *** END FUNCTION ylabels
 % =========================================================================
+```
 
 Also, append a handle of this function to the list of handles at the beginning of the file. Now, your function is included into the test suite.
 
