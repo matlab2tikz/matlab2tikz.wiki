@@ -16,8 +16,8 @@ Note that, in any case, a small test case that demonstrates the previous bad and
 
 1. Fork matlab2tikz on GitHub, add your changes, and send a pull request. More information can be found at http://help.github.com/send-pull-requests/.
 
-2. Create a patch from git directly and send it to me by e-mail. The workflow for this approach is explained here http://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git.
+2. Create a patch from git directly and send it to me trough an issue ticket or by e-mail. The workflow for this approach is explained here http://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git.
 
 3. Create a patch with `diff`. As opposed to the previous two methods that your name will not appear in the git log.
 
-4. If the change is trivial, send me a snippet by e-mail and let me know where it should be included.
+4. If the change is trivial, send me a snippet through an issue ticket or by e-mail and let me know where it should be included.
