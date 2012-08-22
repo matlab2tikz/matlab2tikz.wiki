@@ -1,4 +1,4 @@
-## I've found a bug!/I want candy!
+## I've found a bug!
 
 matlab2tikz is in constant motion and there are things that it can't quite handle yet. Sometimes, labels may be misplaced or matlab2tikz may abort with an error message and not plot anything at all. Also, maybe it can't handle the `fancyPlottingRoutine()` of yours quite yet, but you really really need high-quality figures for the deadline at midnight?
 
