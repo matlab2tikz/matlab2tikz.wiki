@@ -5,8 +5,12 @@ matlab2tikz is in constant motion and there are things that it can't quite handl
 If the latest matlab2tikz release is a while ago and your see a bunch of commits since then at https://github.com/nschloe/matlab2tikz/commits/, your best guess is to get the latest code from GitHub and see if it already works.
 
 If not, it'd certainly be helpful to point out what doesn't work.
-To do so, it's best to create a *simple* plot that demonstrates what goes wrong. Don't overload the figure! If some labels are misplaced, create a figure that has a misplaced label, and leave the colormapped surf-contour Simulink 3D plot out. This makes it easier to find out what the problem is and come up with a fix.
 You can then best create an issue ticket at https://github.com/nschloe/matlab2tikz/issues. This way, you can be sure that all developers see your problem/suggestion and it is not going to drown in any e-mail inbox.
+
+When pointing out an issue, it's most useful to provide a *simple* plot that demonstrates what goes wrong.
+
+  * Don't overload the figure. If some labels are misplaced, create a figure that has a misplaced label, and leave the colormapped surf-contour Simulink 3D plot out. This makes it easier to find out what the problem is and come up with a fix.
+  * Only submit the MATLAB file. The matlab2tikz command line output and the resulting LaTeX file can be reproduced with the MATLAB file already.
 
 ## Contribute code
 If you have an idea of how to add functionality to matlab2tikz, or you see a bug and are motivated enough to fix it, I'll be happy to review and include your changes.
