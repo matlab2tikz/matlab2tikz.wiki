@@ -64,4 +64,4 @@ and then include the file into LaTeX by
 
 h2. Feedback
 
-If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub.
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub. Don't forget to add minimal MATLAB(r) code to your bug report!
