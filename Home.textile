@@ -64,4 +64,4 @@ and then include the file into LaTeX by
 
 h2. Feedback
 
-If you experience bugs or have feature requests, please do not hesitate to file an issue right here on github or visit the "matlab2tikz forum":http://win.ua.ac.be/~nschloe/forum/12.
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub.
