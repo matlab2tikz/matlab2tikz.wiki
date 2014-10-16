@@ -1,0 +1,42 @@
+# Git Workflow tutorial
+
+Most of us are great MATLAB / Octave / TeX hackers, but not everybody is completely at ease with the `git` version control that we are using. This page is a very short guide to the workflow we adhere to in most cases.
+By following this workflow, you minimize the fights you will have with pulling, pushing, and `git` in general.
+Of course, if you know the in-and-outs of `git`, feel free to use your own workflow :+1: 
+
+In general, GitHub also has quite an extensive set of tutorials and documentation on `git`. The page you are reading right now only covers common issues we've observed on this repository. So if you have some questions that are not answered here, they are probably tackled on the [GitHub Help](https://help.github.com/).
+
+## Starting Out
+If you want to make your own changes to the code, you first have to [fork](https://help.github.com/articles/fork-a-repo/) this repository, i.e. make your own copy.
+
+## Writing your code
+Before you start to write your code, make sure you have the latest code from the `master` branch:
+```bash
+git checkout master
+git pull nschloe master
+```
+Then, you want to start a so-called topic branch for whatever feature you are implementing. Let's say we are writing the very imaginative feature "myFeature".
+```
+git checkout -b myFeature
+```
+So now, everything is ready for you to do your thing: write your code, `git add` the files and when you have a small piece of code that works well, `git commit` with a nice message. If you can break up your feature into many small commits (that each produce MATLAB code that doesn't throw errors), it's encouraged to do so.
+
+**TODO: explain why topic branches**
+
+## Request a pull
+Before you can ask us to pull, you first have to push your changes to your public repo on Github:
+```
+git push origin myFeature
+```
+Afterwards, you can do a [pull request](https://help.github.com/articles/using-pull-requests/).
+
+## Wrapping up
+After we've incorporated your code, you can get those changes into your own repository.
+```
+git checkout master
+git pull nschloe master
+```
+If we merged in your topic branch, you are not likely to need it anymore. So we are going to delete it
+```
+git branch -d myFeature
+```
