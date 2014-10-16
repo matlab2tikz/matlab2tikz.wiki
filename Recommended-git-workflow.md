@@ -21,7 +21,11 @@ git checkout -b myFeature
 ```
 So now, everything is ready for you to do your thing: write your code, `git add` the files and when you have a small piece of code that works well, `git commit` with a nice message. If you can break up your feature into many small commits (that each produce MATLAB code that doesn't throw errors), it's encouraged to do so.
 
-**TODO: explain why topic branches**
+**Why topic branches?**
+This is explained in more details [here](https://github.com/dchelimsky/rspec/wiki/Topic-Branches).
+For completeness, here are some of the reasons:
+* It keeps the `master` branch clean and filled with working code.
+* It eases cooperation: when you are working in your `master` branch, it becomes hard for you to `pull` in any new changes we publish to the `nschloe/master` branch. You could get merge conflicts when such a situation occurs and have a little fight with git to get everything sorted out.
 
 ## Request a pull
 Before you can ask us to pull, you first have to push your changes to your public repo on Github:
