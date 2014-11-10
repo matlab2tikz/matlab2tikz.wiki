@@ -4,7 +4,7 @@ Most of us are great MATLAB / Octave / TeX hackers, but not everybody is complet
 By following this workflow, you minimize the fights you will have with pulling, pushing, and `git` in general.
 Of course, if you know the in-and-outs of `git`, feel free to use your own workflow :+1: 
 
-In general, GitHub also has quite an extensive set of tutorials and documentation on `git`. The page you are reading right now only covers common issues we've observed on this repository. So if you have some questions that are not answered here, they are probably tackled on the [GitHub Help](https://help.github.com/).
+In general, GitHub also has quite an extensive set of tutorials and documentation on `git`. The page you are reading right now only covers common issues we've observed on this repository. So if you have some questions that are not answered here, they are probably tackled on the [GitHub Help](https://help.github.com/) or [GitHub Guides](https://guides.github.com/).
 
 ## Starting Out
 If you want to make your own changes to the code, you first have to [fork](https://help.github.com/articles/fork-a-repo/) this repository, i.e. make your own copy.
