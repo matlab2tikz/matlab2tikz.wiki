@@ -5,7 +5,7 @@ The materials are subdivided into different categories where the most relevant i
 * [The Official documentation](http://git-scm.com/doc) contains a lot of interesting materials and a lot of links like the ones below.
 * [Version Control by Example (Eric Sink)](http://ericsink.com/vcbe/) is ideal if you're new to version control. It covers more than git, but starts from the very basics.
 * [Pro Git by Scott Chacon](http://git-scm.com/book/en/v2) is the git reference: it's a great read and it's free! Never go anywhere without it.
-* [GitHub help](https://help.github.com/) covers git and how you should interact with it on GitHub.
+* [GitHub help](https://help.github.com/) and [GitHub guides](https://guides.github.com/) cover git and how you should interact with it on GitHub in specific.
 
 # Video tutorials
 While it's advised to read a tutorial at your own pace, sometimes it is just more convenient to watch a video that spoonfeeds you git.
