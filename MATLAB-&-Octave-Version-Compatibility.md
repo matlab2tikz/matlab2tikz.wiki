@@ -6,4 +6,5 @@ We strive to keep `matlab2tikz` compatible on a wide range of modern versions of
 
 ## External Resources
 * On [Dynare Wiki: MATLAB Versions Compatibility](http://www.dynare.org/DynareWiki/MatlabVersionsCompatibility), an extensive list of changes in MATLAB over the years is documented.
+* In the [Differences between MATLAB & Octave section](http://en.wikibooks.org/wiki/MATLAB_Programming/Differences_between_Octave_and_MATLAB) of the [MATLAB programming wikibook](http://en.wikibooks.org/wiki/MATLAB_Programming), some (mostly syntactic) differences are covered.
 * The MathWorks also have the documentation for [old releases](http://www.mathworks.nl/help/doc-archives.html) available at their website. Unfortunately, this is only for users which have an active support contract (e.g. universities with a Total Academic Headcount license). 
