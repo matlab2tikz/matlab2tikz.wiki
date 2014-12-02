@@ -1,3 +1,7 @@
+_We are currently trying out if [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) is a good fit for this project and the integration with FileExchange._
+**Whenever the document below says "master", please replace this by "develop" for the time being.**
+_The master branch should only be touched in preparation for a release. If we decide to adopt git-flow, this page will be changed accordingly._
+
 # Git Workflow tutorial
 
 Most of us are great MATLAB / Octave / TeX hackers, but not everybody is completely at ease with the `git` version control that we are using. This page is a very short guide to the workflow we adhere to in most cases.
