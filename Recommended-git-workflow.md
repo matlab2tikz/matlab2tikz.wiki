@@ -17,7 +17,7 @@ If you want to make your own changes to the code, you first have to [fork](https
 Before you start to write your code, make sure you have the latest code from the `master` branch:
 ```bash
 git checkout master
-git pull nschloe master
+git pull matlab2tikz master
 ```
 Then, you want to start a so-called topic branch for whatever feature you are implementing. Let's say we are writing the very imaginative feature "myFeature".
 ```
@@ -42,7 +42,7 @@ Afterwards, you can do a [pull request](https://help.github.com/articles/using-p
 After we've incorporated your code, you can get those changes into your own repository.
 ```
 git checkout master
-git pull nschloe master
+git pull matlab2tikz master
 ```
 If we merged in your topic branch, you are not likely to need it anymore. So we are going to delete it
 ```
