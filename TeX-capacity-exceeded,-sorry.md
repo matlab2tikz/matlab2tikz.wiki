@@ -55,7 +55,7 @@ buf_size=5000000
 ```
 Afterwards, call `texhash` to update the LaTeX format files.
 
-# 4: Export your plot as PNG
+# 4 Export your plot as PNG
 If you are unable to use any other way, you can always export your figure as a different format. Typically, if you export a lot of points to a vectorized format such as TikZ, PDF or EPS your file size grows quite large.
 So it might be worthwhile to export your figure to a PNG figure.
 
