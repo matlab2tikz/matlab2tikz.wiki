@@ -6,7 +6,7 @@ The error is caused by a memory limitation built into the classical TeX implemen
 
 There are at multiple possible work-arounds for this problem.
 
-# 1: Use LuaTeX
+# 1 Use LuaTeX
   The [LuaTeX project](http://www.luatex.org/) was created several years ago in order to deal with the shortcomings of the classical TeX implementations. One of LuaTeX's benefits is that it removes the strict memory limitation. If you are using a reasonably modern TeX distribution, it is probably already included in your environment. Try to run the `lualatex` command in your system prompt:
 
 ```shell
@@ -14,13 +14,13 @@ lualatex main.tex
 ```
   and see if it works for you.
 
-# 2: Reduce the number of points in your plot
+# 2 Reduce the number of points in your plot
 You could either manually reduce the number of points you are plotting. But we also provide the `cleanfigure` that tries to do this automatically for you. 
 Generally, this is good idea even when using LuaLaTeX, as the compile time of your figures depends strongly on the number of points you want to plot.
 
 Most of the time, you do not need as many data points as MATLAB(R) includes in its figure. To make the figure a little sparser (without losing too much information), `matlab2tikz` provides the `cleanfigure()` script. In particular, the subfunction `coarsenLine()` might help you out.
 
-# 3: Extend your LaTeX compiler limits
+# 3 Extend your LaTeX compiler limits
 If you cannot (or are reluctant to) change your compiler, you can increase the memory available to LaTeX.
 This will not remove the problem completely: for a lot bigger figures, you will still encounter problems.
 
