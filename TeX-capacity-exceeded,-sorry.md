@@ -65,6 +65,6 @@ As its name suggests, this is especially interesting for 3D plots, for which Tik
 ---
 # References
 
- * [C. Feurensänger, Pgfplots manual](http://mirrors.ctan.org/graphics/pgf/contrib/pgfplots/doc/pgfplots.pdf):
+ * [C. Feuersänger, Pgfplots manual](http://mirrors.ctan.org/graphics/pgf/contrib/pgfplots/doc/pgfplots.pdf):
     - Chapter 6: Memory and speed considerations
     - Section 4.3.8: Support for External Three-Dimensional Graphics
