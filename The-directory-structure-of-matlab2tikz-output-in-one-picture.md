@@ -1,1 +1,1 @@
-![](http://win.ua.ac.be/~nschloe/other/doc/paths-after.png)
+![](https://cloud.githubusercontent.com/assets/177360/3489924/6b520544-054f-11e4-867d-179ece91908f.png)
