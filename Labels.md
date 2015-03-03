@@ -30,3 +30,4 @@ Many of these labels indicate that something is not "default" or specific to a c
 * **Cleanfigure** Issue is related to the `cleanfigure` function and/or its point-reduction algorithm
 * **subplots** Issues related to multiple plots per figure or plot placement
 * **Text** Issues related to text handling (e.g. conversion of included LaTeX text boxes, labels, ...)
+* **development** Issues related to developer-only interfaces (e.g. testing, Travis, code organization, ...)
