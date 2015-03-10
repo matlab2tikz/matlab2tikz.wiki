@@ -17,44 +17,27 @@ When pointing out an issue, it's most useful to provide a *simple* plot that dem
 ## Contribute code and ideas
 If you have an idea of how to add functionality to matlab2tikz, or you see a bug and are motivated enough to fix it, I'll be happy to review and include your changes.
 
-There are different ways of how to contribute your code, here are a few (starting with the easiest for me to handle).
+There are different ways of how to contribute your code, here are a few (starting with the recommended approach).
 Note that, in any case, a small test case that demonstrates the previous bad and now good behavior is always helpful.
 
 * Fork `matlab2tikz` on GitHub, add your changes, and send a [pull request](http://help.github.com/send-pull-requests/). Please follow the [recommended workflow](Recommended-git-workflow).
 
-* Create a patch from git directly and send it to me trough an issue ticket or by e-mail. The workflow for this approach is explained here http://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git.
+* Create a patch from git directly and send it using an issue ticket or by e-mail. The workflow for this approach is explained [here](http://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git).
 
 * Create a patch with `diff`. As opposed to the previous two methods that your name will not appear in the git log.
 
-* If the change is trivial, send me a snippet through an issue ticket and let us know where it should be included.
+* If the change is trivial, send us a snippet through an issue ticket and let us know where it should be included.
 
 ## Running the test suite
 
-To use the test suite yourself, do the following.
-
-1. Start MATLAB(R), go to the folder `test/`.
-2. Execute `testMatlab2tikz()` to run all tests, or optionally `testMatlab2tikz( [3:15] )` to run only a certain number of tests. This script will produce PDF "screenshots" of your MATLAB(R) as well as TikZ-conversions of the plots. Those are all included in a LaTeX file at `test/tex/`.
-3. Go to `test/tex/` and compile the LaTeX file `acid.tex`. On Unix systems, this can be done by typing `make`.
-4. Review the file `acid.pdf`.
+To use the test suite yourself, follow the instruction in our [testing README](../tree/develop/test).
 
 ## Adding test cases
 
-If you have discovered and fixed a bug in matlab2tikz, and you'd like to be sure that other contributers will not destroy the functionality that you added, then you may want to think about adding a test function for your case.
+If you have discovered and fixed a bug in `matlab2tikz`, and you'd like to be sure that other contributers will not destroy the functionality that you added, then you may want to think about adding a test function for your case.
 
-To this end, edit the file `test/testfunctions.m` and add a routine at the end that produces a MATLAB(R) plot at the end of the file, e.g.,
-```matlab
-function description = ylabels()
-
-  x = 0:.01:2*pi;
-  H = plotyy(x,sin(x),x,3*cos(x));
-
-  ylabel(H(1),'sin(x)');
-  ylabel(H(2),'3cos(x)');
-
-  xlabel(gca,'time')
-
-  description = 'Separate y-labels.';
-end
-```
+To this end, edit the file `test/suites/ACID.m` and add a routine at the end that produces a MATLAB(R) plot at the end of the file (please take a look at some of the other tests to see how such a function should behave). Note that you must not call the `figure` function from within your test function.
 
 Also, append a handle of this function to the list of handles at the beginning of the file. Now, your function is included into the test suite.
+
+If you have access to multiple versions of MATLAB and Octave, it is also advised to test your code in MATLAB 2014a (or slightly older), MATLAB 2014b or newer and the latest Octave version.
