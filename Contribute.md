@@ -31,7 +31,7 @@ Note that, in any case, a small test case that demonstrates the previous bad and
 
 ## Running the test suite
 
-To use the test suite yourself, follow the instruction in our [testing README](../tree/develop/test).
+To use the test suite yourself, follow the instructions in our [testing README](../tree/develop/test).
 
 ## Adding test cases
 
