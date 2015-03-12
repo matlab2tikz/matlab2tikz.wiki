@@ -42,3 +42,40 @@ To this end, edit the file `test/suites/ACID.m` and add a routine at the end tha
 Also, append a handle of this function to the list of handles at the beginning of the file. Now, your function is included into the test suite.
 
 If you have access to multiple versions of MATLAB and Octave, it is also advised to test your code in MATLAB 2014a (or slightly older), MATLAB 2014b or newer and the latest Octave version.
+
+# Being a developer
+
+Since we want to run everything in a more-or-less democratic way, there are a few conventions that we try to follow to keep everybody happy. This is mainly of interest for the developers of `matlab2tikz`.
+
+## Roles
+Next to our users, we have 3 special kinds of people.
+
+* [Associate Developers](https://github.com/orgs/matlab2tikz/teams/associate-developers) are people we want to acknowledge for their work on `matlab2tikz`. Most of the time, they have just started writing code for `matlab2tikz` (or they have written code for `matlab2tikz` in long forgotten times). Once you've submitted a pull request, you can expect to be invited to join this team.
+* [Developers](https://github.com/orgs/matlab2tikz/teams/developers) are people who have contributed a significant amount of work to `matlab2tikz`. The advantage of being a developer is that you are given the responsibility to merge pull requests of other people. If you have illustrated that you are a great asset for this project (e.g. we have merged your many pull requests), you can expect an invite for this team.
+* [Owners](https://github.com/orgs/matlab2tikz/teams/owners) are here to keep the project moving in the right direction and are responsible of inviting you to become an (associate) developer. If we do forget to bump your status, please feel free to contact us!
+
+## Issue reports
+In our issue reports (and feature requests), we have a few [Labels](labels) that describe the nature and status of each issue report.
+Please add the appropriate labels if you stumble across an issue that has none.
+
+If a new issue is reported and you feel that you can help to understand the problem or even help come to a solution, go ahead an join the conversation.
+
+There are a few labels that deserve special attention here:
+ * **discussion:** indicates that discussion is strongly encouraged. If you have an opinion or a relevant idea: please speak up!
+ * **work-in-progress** indicates that work is underway and that some people are tackling the issues. If you want to help out, make sure you communicate this.
+
+Next to the **work-in-progress** label, issues can be assigned to someone (but they don't have to be). Such an assignment basically means that the next action should be taken by that person. If you assign yourself, you signal your intent "I will take care of this".
+
+### Pull requests
+Pull requests (PRs) are a special kind of issue report in that they contain new code for the project. Please follow the guidelines below.
+
+* If the PR is meant to fix a certain issue, make sure you link to that issue, possibly even with a [keyword](https://help.github.com/articles/closing-issues-via-commit-messages/) such as "closes" to close the issue automatically after the PR is merged.
+* When you file a PR as a developer, please indicate how you have tested the code (what MATLAB/Octave versions, ...).
+* Everybody (users, associate developers, developers, ...) is welcome to review a PR.
+* Review the code in the PR thoroughly. This can either be done commit-per-commit or for the whole PR at once. The latter is faster and easier to keep an overview of the discussion. The former is mainly interesting if you wish to follow the train-of-thought.
+* All PRs should be merged into `develop`! Only owners will file PRs (of `develop`) in preparation of a new release.
+* Wait for the automatic build to finish and *do not* merge a broken build. If the build is broken, the test results should be inspected and an appropriate action should be indicated (e.g. "fix hashes because the new output is better than the old one").
+* Never merge a PR with the "work-in-progress" label attached: it indicates there is still work to be done (or being done).
+* A pull request should be approved by at least one (other) developer before it is merged. You can indicate your approval by posting `:+1:` (:+1:) to the PR (not a single commit!). 
+* If you want to reject a PR, please do so in a respectful and polite way: at least state why you think it should not be merged.
+* Only merge a PR if all suggested improvements have been addressed and a consensus has been reached on all points.
