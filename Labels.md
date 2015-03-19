@@ -1,7 +1,7 @@
 This page explains the meaning of the different [labels](../labels) in the [issue tracker](../issues).
 
-Management labels
------------------
+# Management labels
+
 These labels serve to track the progress of an issue report or communicate the intent.
 
 * **feature request**: when a new feature is requested (or an old one needs to be extended) 
@@ -10,6 +10,17 @@ These labels serve to track the progress of an issue report or communicate the i
   - On closed issues, this can mean that the work-around is regarded as the proper way to do something.
   - On open issues, this means that the issue is slightly less urgent but will be tackled eventually.
 * **work-in-progress**: under active development. For [pull requests](../pulls), this means the code *should NOT be merged yet*.
+
+## Version labels
+
+These labels indicate how big a change is on the API level (the calling syntax of our different public functions).
+They should be assigned following the specs of [Semantic Versioning 2.0](http://semver.org/spec/v2.0.0.html):
+
+* **+1.0.0** (i.e. "major" change): when you make incompatible API changes,
+* **+0.1.0** (i.e. "minor" change): when you add functionality in a backwards-compatible manner, and
+* **+0.0.1** (i.e. a "patch"): when you make backwards-compatible small improvements (e.g. refactorings) or bug fixes.
+
+This does not actually assign the new version number, but indicates to the other developers how the version number should be increased when those issues are incorporated into the releases in `master`.
 
 Environment-related labels
 --------------------------
