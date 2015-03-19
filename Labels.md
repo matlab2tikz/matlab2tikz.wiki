@@ -19,9 +19,9 @@ They should be assigned following the specs of [Semantic Versioning 2.0](http://
 * **+1.0.0** (i.e. "major" change): when you make incompatible API changes,
 * **+0.1.0** (i.e. "minor" change): when you add functionality in a backwards-compatible manner, and
 * **+0.0.1** (i.e. a "patch"): when you make backwards-compatible small improvements (e.g. refactorings) or bug fixes.
-* **+0.0.0**: when the code is not altered (but something else is: e.g. how we work) and hence the version should not be increased.
 
 This does not actually assign the new version number, but indicates to the other developers how the version number should be increased when those issues are incorporated into the releases in `master`.
+Note also that these do *not* imply importance of the issue nor an estimate of the workload!
 
 Environment-related labels
 --------------------------
