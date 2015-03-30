@@ -21,7 +21,7 @@ Generally, this is good idea even when using LuaLaTeX, as the compile time of yo
 Most of the time, you do not need as many data points as MATLAB(R) includes in its figure. To make the figure a little sparser (without losing too much information), `matlab2tikz` provides the `cleanfigure()` script. In particular, the subfunction `coarsenLine()` might help you out.
 
 # 3 Adjust output format
-Run `matlab2tikz` with the additional parameters `floatFormat` and foe example `%.3f` to output the numbers with three decimals. The default of `m2t` is `%.15g`.
+Run `matlab2tikz` with the additional parameters `floatFormat` and for example `%.3f` to output the numbers with three decimals. The default of `m2t` is `%.15g`.
 
 # 4 Extend your LaTeX compiler limits
 If you cannot (or are reluctant to) change your compiler, you can increase the memory available to LaTeX.
