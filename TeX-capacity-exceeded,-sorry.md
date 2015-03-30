@@ -20,7 +20,10 @@ Generally, this is good idea even when using LuaLaTeX, as the compile time of yo
 
 Most of the time, you do not need as many data points as MATLAB(R) includes in its figure. To make the figure a little sparser (without losing too much information), `matlab2tikz` provides the `cleanfigure()` script. In particular, the subfunction `coarsenLine()` might help you out.
 
-# 3 Extend your LaTeX compiler limits
+# 3 Adjust output format
+Run `matlab2tikz` with the additional parameters `floatFormat` and foe example `%.3f` to output the numbers with three decimals. The default of `m2t` is `%.15g`.
+
+# 4 Extend your LaTeX compiler limits
 If you cannot (or are reluctant to) change your compiler, you can increase the memory available to LaTeX.
 This will not remove the problem completely: for a lot bigger figures, you will still encounter problems.
 
@@ -55,7 +58,7 @@ buf_size=5000000
 ```
 Afterwards, call `texhash` to update the LaTeX format files.
 
-# 4 Export your plot as PNG
+# 5 Export your plot as PNG
 If you are unable to use any other way, you can always export your figure as a different format. Typically, if you export a lot of points to a vectorized format such as TikZ, PDF or EPS your file size grows quite large.
 So it might be worthwhile to export your figure to a PNG figure.
 
