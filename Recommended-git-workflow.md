@@ -8,6 +8,7 @@ In general, GitHub also has quite an extensive set of tutorials and documentatio
 
 ## Starting Out
 If you want to make your own changes to the code, you first have to [fork](https://help.github.com/articles/fork-a-repo/) this repository, i.e. make your own copy.
+In this tutorial, we will assume that you have a local repository which has a remote called `upstream` that points to `git@github.com:matlab2tikz/matlab2tikz.git` or `git@github.com:matlab2tikz/matlab2tikz.git`
 
 ## Writing your code
 Before you start to write your code, make sure you have the latest code from the `develop` branch:
