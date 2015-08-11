@@ -70,12 +70,12 @@ Next to the **work-in-progress** label, issues can be assigned to someone (but t
 Pull requests (PRs) are a special kind of issue report in that they contain new code for the project. Please follow the guidelines below.
 
 * If the PR is meant to fix a certain issue, make sure you link to that issue, possibly even with a [keyword](https://help.github.com/articles/closing-issues-via-commit-messages/) such as "closes" to close the issue automatically after the PR is merged.
-* When you file a PR as a developer, please indicate how you have tested the code (what MATLAB/Octave versions, ...).
+* When you file a PR as a developer, please indicate how you have tested the code (what MATLAB/Octave versions, OS, ...).
 * Everybody (users, associate developers, developers, ...) is welcome to review a PR.
 * Review the code in the PR thoroughly. This can either be done commit-per-commit or for the whole PR at once. The latter is faster and easier to keep an overview of the discussion. The former is mainly interesting if you wish to follow the train-of-thought.
 * All PRs should be merged into `develop`! Only owners will file PRs against "master" in preparation of a new release.
 * Wait for the automatic build to finish and *do not* merge a broken build. If the build is broken, the test results should be inspected and an appropriate action should be indicated (e.g. "fix hashes because the new output is better than the old one").
-* Never merge a PR with the "work-in-progress" label attached: it indicates there is still work to be done (or being done).
+* Never merge a PR with the "do-not-merge" label attached: it indicates there is still work to be done.
 * A pull request should be approved by at least one (other) developer before it is merged. You can indicate your approval by posting `:+1:` (:+1:) to the PR (not a single commit!). 
 * If you want to reject a PR, please do so in a respectful and polite way: at least state why you think it should not be merged.
 * Only merge a PR if all suggested improvements have been addressed and a consensus has been reached on all points.
