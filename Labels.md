@@ -9,7 +9,8 @@ These labels serve to track the progress of an issue report or communicate the i
 * **workaround-exists**: a work-around for the issue is known and has been described in the issue report. 
   - On closed issues, this can mean that the work-around is regarded as the proper way to do something.
   - On open issues, this means that the issue is slightly less urgent but will be tackled eventually.
-* **work-in-progress**: under active development. For [pull requests](../pulls), this means the code *should NOT be merged yet*.
+* **work-in-progress**: under active development. 
+* **do-not-merge**: means the pull request *should NOT be merged yet*.
 
 ## Version labels
 
@@ -27,7 +28,9 @@ Environment-related labels
 --------------------------
 
 * **matlab** This is a MATLAB-specific issue (i.e. cannot be reproduced in Octave)
+* **HG1** All issues related to Handle Graphics 1 (HG1), i.e. the default graphics framework in MATLAB 2014a and older.
 * **HG2** All issues related to Handle Graphics 2 (HG2), i.e. the default graphics framework introduced in MATLAB R2014b.
+* **HGx-Rxxxx** Issues related to a specific version (xxxx) of MATLAB, that cannot be reproduced in other versions.
 * **octave** This is an Octave-specific issue (i.e. cannot be reproduced in MATLAB)
 * **deprecated** This bug is related to a deprecated environment of MATLAB, Octave, TikZ, pgfplots, ... Such issues have very low priority or will not be fixed at all.
 * **dependency-related** This issue is tightly coupled our dependencies (e.g. LaTeX, pgfplots, TikZ, MATLAB, Octave, ...) and their specific behavior, bugs or missing features. The best (or only) place where such issues can be fixed, is in the dependency instead of in `matlab2tikz`.
