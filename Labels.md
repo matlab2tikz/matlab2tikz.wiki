@@ -7,7 +7,7 @@ These labels serve to track the progress of an issue report or communicate the i
 * **feature request**: when a new feature is requested (or an old one needs to be extended) 
 * **discussion**: everybody is encouraged to join the discussion, probably some consensus needs to be reached
 * **workaround-exists**: a work-around for the issue is known and has been described in the issue report. 
-  - On closed issues, this can mean that the work-around is regarded as the proper way to do something.
+  - On closed issues, this can mean that the work-around is regarded as the proper way to do something (or has been fixed since).
   - On open issues, this means that the issue is slightly less urgent but will be tackled eventually.
 * **work-in-progress**: under active development. 
 * **do-not-merge**: means the pull request *should NOT be merged yet*.
