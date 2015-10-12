@@ -6,7 +6,9 @@ For every pull request, Jenkins will try to build the *merged* pull request on s
  - MATLAB 2014a
  - MATLAB 2014b
  - Octave 3.8
+
 if the person who requests the pull is part of the matlab2tikz organization.
+
 For security reasons, pull requests of outsiders are not build automatically, but require confirmation from a [developer](https://github.com/orgs/matlab2tikz/teams/developers).
 
 ## Communicating with the bot
