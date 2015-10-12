@@ -47,3 +47,7 @@ A few interesting things (both in the center panel and left sidebar):
  - Again you can see what likely caused a build fail. Clicking on "Indication N" takes you to the part of the log that makes Jenkins decide that way.
  - If you click on **ACID report** you get the typical Travis report formatted as HTML page.
  - You can also look at the **Console output** produced during the build if you prefer an unformatted representation.
+
+## Changelog
+This is a short and incomplete changelog of what has changed to our Jenkins. This should allow us to track any regressions of Jenkins.
+ - **2015 Oct 12**, @egeerardyn: installed `Xvfb` plugin and configured it. Hopefully, this allows some MATLAB tests depending on the Filter Design toolbox to run properly.
