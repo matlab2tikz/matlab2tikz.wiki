@@ -38,7 +38,7 @@ The output that `matlab2tikz` produces is a TikZ file `/latex/figures/figure.tik
 \begin{tikzpicture}
 \begin{axis}
   \addplot table{data/figure1.tsv};
-  \addplot graphics{data/figure1.png}
+  \addplot graphics{data/figure1.png};
 \end{axis}
 \end{tikzpicture}
 ```
