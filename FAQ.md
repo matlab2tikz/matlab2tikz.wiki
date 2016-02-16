@@ -1,0 +1,37 @@
+In this page, some frequently asked questions are handled. Please feel free to add content to this page when you run into problems that other people may face as well.
+
+Please also have a look at our [Common Problems](https://github.com/matlab2tikz/matlab2tikz/wiki/Common-problems) page.
+
+### How can I change the number formatting?
+The numbers are formatted using the features provided by pgf/TikZ (as implemented by Christian Feuersänger, the author of pgfplots).
+In [chapter 94 "Number Printing" of the  pgf/TikZ manual][pgfmanual], the relevant keys are explained in detail.
+
+E.g. if you prefer numbers formatted as "1 234.56", you can just add
+```latex
+\pgfset{number format/1000 sep={\,}}
+```
+to your LaTeX document.
+
+### LaTeX complains "I do not know the key '...'"
+If you are passing custom TikZ code to matlab2tikz, please make sure that code is valid.
+Otherwise, your pgfplots version is likely outdated.
+It is recommended that you update your LaTeX installation, e.g. with [TeXLive manager (tlmgr)][tlmgr] or download the latest version of your LaTeX distribution (e.g. [MikTeX][miktex], [MacTeX][mactex] or [TeXLive][texlive]).
+
+**TODO: explain using TEXINPUTS with TDS package**
+
+### How do I check which version of pgfplots, TikZ, ... I have?
+If you compile the following document with LaTeX, the PDF output will show what versions you are using.
+```latex
+\documentclass{standalone}
+\usepackage{tikz,pgfplots}
+\begin{document}
+TikZ: \expandafter\csname ver@tikz.sty\endcsname \\
+pgfplots: \expandafter\csname ver@pgfplots.sty\endcsname \\
+\end{document}
+```
+
+[pgfmanual]: https://www.ctan.org/pkg/pgf
+[tlmgr]: https://www.tug.org/texlive/tlmgr.html
+[mactex]: http://tug.org/mactex/
+[miktex]: http://miktex.org
+[texlive]: https://www.tug.org/texlive/
