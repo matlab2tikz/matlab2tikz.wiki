@@ -30,6 +30,17 @@ pgfplots: \expandafter\csname ver@pgfplots.sty\endcsname \\
 \end{document}
 ```
 
+### How can I export each subplot to a different TikZ file?
+You can use [subplot2plot](http://www.mathworks.com/matlabcentral/fileexchange/31136-subplot2plot) to place all your subplots in different figure windows which you can export as normal using `matlab2tikz`
+
+```matlab
+% Depends on: http://www.mathworks.com/matlabcentral/fileexchange/31136-subplot2plot
+figs = subplot2plot(gcf);
+for iFigure = 1:numel(figs)
+    matlab2tikz(sprintf('file%d.tikz', iFigure), 'figurehandle', figs{iFigure}, ...);
+end
+```
+
 [pgfmanual]: https://www.ctan.org/pkg/pgf
 [tlmgr]: https://www.tug.org/texlive/tlmgr.html
 [mactex]: http://tug.org/mactex/
