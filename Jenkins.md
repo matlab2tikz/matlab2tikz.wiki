@@ -53,3 +53,9 @@ A few interesting things (both in the center panel and left sidebar):
 ## Changelog
 This is a short and incomplete changelog of what has changed to our Jenkins. This should allow us to track any regressions of Jenkins.
  - **2015 Oct 12**, @egeerardyn: installed `Xvfb` plugin and configured it. Hopefully, this allows some MATLAB tests depending on the Filter Design toolbox to run properly.
+
+## Remaining tasks
+This is an incomplete list of tasks that should/could happen:
+ - Make sure the server connects to the network (currently wifi, but maybe better to ethernet) at boot without graphical login.
+ - Write scripts for granting SSH access to developers automatically based on their Github keys
+ - Integrate with [PMD/CPD](https://pmd.github.io) to check for duplicate code and other code smells.
