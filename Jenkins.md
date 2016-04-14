@@ -23,6 +23,8 @@ Any [developer](https://github.com/orgs/matlab2tikz/teams/developers) can respon
 
 At any random time, you should also be able to instruct the bot to test the current PR again using `@matlab2tikzBot: please test this`
 
+**Tip:** You can add these commands to your [saved replies](https://github.com/settings/replies) for convenience
+
 ## Navigating Jenkins
 Note that you can always use the breadcrumbs bar at the top to navigate or to look where you are in the hierarchy.
 
