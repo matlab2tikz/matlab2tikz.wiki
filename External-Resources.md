@@ -10,3 +10,5 @@ Some pages outside GitHub contain information on Matlab2TikZ.
 
 * http://neishabouri.net/tips/2014/01/27/tips-and-tricks-for-creating-figures-in-tikz.html
 * http://tex.stackexchange.com/questions/173469/tikzmatlab2tikz
+* http://tex.stackexchange.com/questions/57737/automatically-set-file-name-of-externalized-graphics-equal-to-the-file-name-of-t/57738#57738
+* http://tex.stackexchange.com/questions/51757/how-can-i-use-tikz-to-make-standalone-svg-graphics
