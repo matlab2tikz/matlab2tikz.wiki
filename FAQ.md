@@ -48,7 +48,7 @@ If you export an intraday time-series plot to TikZ, you cannot compile the figur
     Dimension too large. \end{axis}
     
 latex error. This arises when you use intraday `datenum()` dates, e.g. 736470.73. The following example reproduces the issue
-```
+```matlab
 dt = linspace(now(),now()+0.1,100);
 y  = cumsum(randn(1,100));
 plot(dt,y)
@@ -57,6 +57,7 @@ datetick
 
 A workaround is to map the dates into integers and use manual xticks
 
+```matlab
 % Re-map dates and re-plot
 [~,~,x] = unique(dt);
 plot(x,y)
@@ -69,7 +70,7 @@ fmt      = 'hh:MM';
 ticks  = linspace(x(1),x(end),numticks);
 labels = datestr(linspace(min(dt),max(dt),numticks), fmt);
 set(gca, 'xtick',ticks, 'XTickLabel',labels)
-
+```
 [pgfmanual]: https://www.ctan.org/pkg/pgf
 [tlmgr]: https://www.tug.org/texlive/tlmgr.html
 [mactex]: http://tug.org/mactex/
