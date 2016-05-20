@@ -43,11 +43,12 @@ end
 
 ### Time-series plot raises "Dimension too large" .tex error
 
-If you export an intraday time-series plot to TikZ, you cannot compile the figure and you get a 
+If you export an intraday time-series plot to TikZ, you cannot compile the figure and you get latex error
 
     Dimension too large. \end{axis}
     
-latex error. This arises when you use intraday `datenum()` dates, e.g. 736470.73. The following example reproduces the issue
+This problem arises if you used intraday `datenum()` dates like 736470.73 in your plots. The following example reproduces the issue
+
 ```matlab
 dt = linspace(now(),now()+0.1,100);
 y  = cumsum(randn(1,100));
