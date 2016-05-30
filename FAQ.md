@@ -47,7 +47,7 @@ If you export an intraday time-series plot to TikZ, you cannot compile the figur
 
     Dimension too large. \end{axis}
     
-This problem arises if you used intraday `datenum()` dates like 736470.73 in your plots. The following example reproduces the issue
+This problem arises if you used Matlab **intraday dates** like 736470.73 in your plots. The following example reproduces the issue
 
 ```matlab
 dt = linspace(now(),now()+0.1,100);
@@ -72,6 +72,25 @@ ticks  = linspace(x(1),x(end),numticks);
 labels = datestr(linspace(min(dt),max(dt),numticks), fmt);
 set(gca, 'xtick',ticks, 'XTickLabel',labels)
 ```
+
+If you have multiple **time series of different lengths**, first create a union of all the timestamps, then map each series into that vector
+
+```matlab
+% Sample data with two time-series
+dta = linspace(now(),now()+0.1,100);
+dtb = linspace(now()+0.07,now()+0.09,10);
+a   = cumsum(randn(100,1));
+b   = cumsum(randn(10,1));
+
+% Map to unique time-vector
+dt       = union(dta,dtb);
+[~,posa] = ismember(dta,dt);
+[~,posb] = ismember(dtb,dt);
+
+plot(posa',a, posb',b)
+```
+After the plot, set ticks and labels as in the previous example.
+
 [pgfmanual]: https://www.ctan.org/pkg/pgf
 [tlmgr]: https://www.tug.org/texlive/tlmgr.html
 [mactex]: http://tug.org/mactex/
