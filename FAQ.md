@@ -68,7 +68,7 @@ numticks = 7;
 fmt      = 'hh:MM';
 
 % Set manually
-ticks  = linspace(x(1),x(end),numticks);
+ticks  = linspace(dt(1),dt(end),numticks);
 labels = datestr(linspace(min(dt),max(dt),numticks), fmt);
 set(gca, 'xtick',ticks, 'XTickLabel',labels)
 ```
