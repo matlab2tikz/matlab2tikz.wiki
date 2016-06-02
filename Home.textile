@@ -64,4 +64,7 @@ and then include the file into LaTeX by
 
 h2. Feedback
 
-If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub. Don't forget to add minimal MATLAB(r) code to your bug report!
+If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub. The issue should include the following:
+    * A minimal MATLAB(r) code reproducing your issue. Either with generic data or your data uploaded as a zip file
+    * A comparison of the generated pdf (if it compiled) and the original MATLAB(r) figure (export as jpeg)
+    * Which version of matlab2tikz are you using and which version of pgfplots do you have. Please check the FAQ if you dont know where to get that information.
