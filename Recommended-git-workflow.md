@@ -8,7 +8,7 @@ In general, GitHub also has quite an extensive set of tutorials and documentatio
 
 ## Starting Out
 If you want to make your own changes to the code, you first have to [fork](https://help.github.com/articles/fork-a-repo/) this repository, i.e. make your own copy.
-In this tutorial, we will assume that you have a local repository which has a remote called `upstream` that points to `git@github.com:matlab2tikz/matlab2tikz.git` or `git@github.com:matlab2tikz/matlab2tikz.git`
+In this tutorial, we will assume that you have a local repository which has a remote called `upstream` that points to `git@github.com:matlab2tikz/matlab2tikz.git`.
 
 ## Writing your code
 Before you start to write your code, make sure you have the latest code from the `develop` branch:
@@ -25,8 +25,8 @@ So now, everything is ready for you to do your thing: write your code, `git add`
 **Why topic branches?**
 This is explained in more details [here](https://github.com/dchelimsky/rspec/wiki/Topic-Branches).
 For completeness, here are some of the reasons:
-* It keeps the `master` branch clean and filled with working code.
-* It eases cooperation: when you are working in your `master` branch, it becomes hard for you to `pull` in any new changes we publish to the `nschloe/master` branch. You could get merge conflicts when such a situation occurs and have a little fight with git to get everything sorted out.
+* It keeps the `develop` branch clean and filled with working code.
+* It eases cooperation: when you are working in your `develop` or `master` branch, it becomes hard for you to `pull` in any new changes we publish to the `matlab2tikz/develop` branch. You could get merge conflicts when such a situation occurs and have a little fight with git to get everything sorted out.
 
 ## Request a pull
 Before you can ask us to pull, you first have to push your changes to your public repo on Github:
