@@ -54,7 +54,8 @@ A few interesting things (both in the center panel and left sidebar):
 
 ## Changelog
 This is a short and incomplete changelog of what has changed to our Jenkins. This should allow us to track any regressions of Jenkins.
- - **2015 Oct 12**, @egeerardyn: installed `Xvfb` plugin and configured it. Hopefully, this allows some MATLAB tests depending on the Filter Design toolbox to run properly.
+ - **2015 October 12**: @egeerardyn: installed `Xvfb` plugin and configured it. Hopefully, this allows some MATLAB tests depending on the Filter Design toolbox to run properly.
+ - **2016 September 5 - 16 **: @egeerardyn: Jenkins server downtime is scheduled: the Jenkins server will be moved to a new location.
 
 ## Remaining tasks
 This is an incomplete list of tasks that should/could happen:
