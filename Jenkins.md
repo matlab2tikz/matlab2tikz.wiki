@@ -57,6 +57,7 @@ This is a short and incomplete changelog of what has changed to our Jenkins. Thi
  - **2015 October 12**: @egeerardyn: installed `Xvfb` plugin and configured it. Hopefully, this allows some MATLAB tests depending on the Filter Design toolbox to run properly.
  - **2016 Spring**: Jenkins server now uses wired LAN instead of wireless LAN. 
  - **2016 September 5 - 16**: @egeerardyn: Jenkins server downtime is scheduled: the Jenkins server will be moved to a new location.
+ - **2016 November 23**: @egeerardyn: Server update removed dependency of `libread.so.6` from Octave. Patched in the `so.7` version which seems to launch Octave 3.8 just fine for the time being.
 
 ## Remaining tasks
 This is an incomplete list of tasks that should/could happen:
