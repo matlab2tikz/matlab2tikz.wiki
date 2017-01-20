@@ -4,7 +4,7 @@ Please also have a look at our [Common Problems](https://github.com/matlab2tikz/
 
 ### How can I change the number formatting?
 The numbers are formatted using the features provided by pgf/TikZ (as implemented by Christian Feuersänger, the author of pgfplots).
-In [chapter 94 "Number Printing" of the  pgf/TikZ manual][pgfmanual], the relevant keys are explained in detail.
+In [chapter 92 "Number Printing" of the  pgf/TikZ manual][pgfmanual], the relevant keys are explained in detail.
 
 E.g. if you prefer numbers formatted as "1 234.56", you can just add
 ```latex
