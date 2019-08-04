@@ -1,4 +1,4 @@
-Sometimes when converting a MATLAB(R) figure into TikZ, LaTeX will bail out will bail out with an error message of the type
+Sometimes when converting a MATLAB(R) figure into TikZ, LaTeX will bail out with an error message of the type
 
     ! TeX capacity exceeded, sorry [main memory size=5000000].
 
