@@ -2,6 +2,18 @@ In this page, some frequently asked questions are handled. Please feel free to a
 
 Please also have a look at our [Common Problems](https://github.com/matlab2tikz/matlab2tikz/wiki/Common-problems) page.
 
+### My plots' markers (dots) size is too big
+
+If you have data plots of a lot of crowded dots, you may find the size of the dots matlab2tikz uses too big, as in [here](https://user-images.githubusercontent.com/10998835/90427507-25ba7a80-e0b2-11ea-92eb-7120a4e2e8ef.png). In order to that to look like [this](https://user-images.githubusercontent.com/10998835/90427631-526e9200-e0b2-11ea-8fb1-1c0ae6a48336.png), Use e.g:
+
+```m
+h = plot(1:10,'b-o')
+m2tcustom(h, 'extraOptions', 'mark size=0.4pt')
+matlab2tikz(...)
+```
+
+`m2tcustom` can be further used to add special tikz options. You can read more about it in the source code [here](https://github.com/matlab2tikz/matlab2tikz/blob/master/src/m2tcustom.m). This FAQ was added after [#1084](https://github.com/matlab2tikz/matlab2tikz/pull/1084).
+
 ### How can I change the number formatting?
 The numbers are formatted using the features provided by pgf/TikZ (as implemented by Christian Feuersänger, the author of pgfplots).
 In [chapter 92 "Number Printing" of the  pgf/TikZ manual][pgfmanual], the relevant keys are explained in detail.
